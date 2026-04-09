@@ -134,8 +134,8 @@
 | [ossu/computer-science](https://github.com/ossu/computer-science) | 计算机科学免费自学教程 | ⭐️⭐️⭐️ |
 | [Jack-Cherish/Machine-Learning](https://github.com/Jack-Cherish/Machine-Learning) | 机器学习实战 | ⭐️⭐️⭐️⭐️ |
 | [total-typescript/beginners-typescript-tutorial](https://github.com/total-typescript/beginners-typescript-tutorial) | 交互式TS新手指南 | ⭐️⭐️⭐️⭐️ |
-| [javascript-guidebook](https://github.com/tsejx/javascript-guidebook) | JS前端知识图谱 | ⭐️⭐️⭐️⭐️ |
-| [labuladong/fucking-algorith](https://github.com/labuladong/fucking-algorith) | 刷算法全靠套路，认准 labuladong 就够了！| ⭐️⭐️⭐️⭐️⭐️ |
+| [tsejx/javascript-guidebook](https://github.com/tsejx/javascript-guidebook) | JS前端知识图谱 | ⭐️⭐️⭐️⭐️ |
+| [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) | 刷算法全靠套路，认准 labuladong 就够了！| ⭐️⭐️⭐️⭐️⭐️ |
 | [CavsZhouyou/Front-End-Interview-Notebook](https://github.com/CavsZhouyou/Front-End-Interview-Notebook) | 前端面试复习笔记 | ⭐️⭐️⭐️⭐️⭐️ |
 | [haizlin/fe-interview](https://github.com/haizlin/fe-interview) | 前端面试每日3+1 | ⭐️⭐️⭐️⭐️⭐️ |
 | [learn-anything/learn-anything](https://github.com/learn-anything/learn-anything) | 确认过眼神，老卷王了 | ⭐️⭐️⭐️⭐️⭐️ |
